@@ -55,10 +55,6 @@
           "href": "#services"
         },
         {
-          "name": "Gallery",
-          "href": "#gallery"
-        },
-        {
           "name": "Why Choose Us",
           "href": "#why"
         },
@@ -67,12 +63,12 @@
           "href": "#testimonials"
         },
         {
-          "name": "Contact Us",
-          "href": "#contact"
+          "name": "Gallery",
+          "href": "#gallery"
         },
         {
-          "name": "FAQs",
-          "href": "#faq"
+          "name": "Contact Us",
+          "href": "#contact"
         }
       ],
       "headline": "LET'S TALK",
