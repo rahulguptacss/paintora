@@ -1,0 +1,398 @@
+{
+  "common": {
+    "Header": {
+      "logo_text": "Paintora",
+      "logo": "/logo/logo.webp",
+      "links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About Us",
+          "href": "#about"
+        },
+        {
+          "name": "Services",
+          "href": "#services"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "Gallery",
+          "href": "#gallery"
+        }
+      ],
+      "phone": "+100000000000",
+      "phone_label": "Call Us Anytime",
+      "phone_href": "tel:+100000000000",
+      "button_text": "Contact Us",
+      "button_href": "#contact",
+      "menu_toggle_aria": "Toggle navigation menu",
+      "close_aria": "Close menu"
+    },
+    "Footer": {
+      "logo_text": "Paintora",
+      "logo": "/logo/white-logo.webp",
+      "quick_links_title": "Top Links",
+      "quick_links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About Us",
+          "href": "#about"
+        },
+        {
+          "name": "Services",
+          "href": "#services"
+        },
+        {
+          "name": "Gallery",
+          "href": "#gallery"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "Contact Us",
+          "href": "#contact"
+        },
+        {
+          "name": "FAQs",
+          "href": "#faq"
+        }
+      ],
+      "headline": "LET'S TALK",
+      "headline_highlight": "With Us",
+      "headline_href": "#contact",
+      "address": "123 Education Lane, New York, NY 10001",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "socials_label": "Follow Us On:",
+      "socials": [
+        {
+          "name": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "name": "Dribble",
+          "href": "https://dribbble.com"
+        },
+        {
+          "name": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "name": "Youtube",
+          "href": "https://youtube.com"
+        }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": {
+        "name": "Lestow",
+        "href": "https://lestow.com/"
+      }
+    },
+    "BackToTop": {
+      "aria_label": "Back to top"
+    }
+  },
+  "categories": {
+    "HomeServices": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "Paintora | Premium Painting Service for Home & Business",
+                "description": "Precision interior and exterior painting services for homes, offices, and commercial spaces by certified Paintora professionals."
+              },
+              "components": [
+                {
+                  "key": "HeroSection",
+                  "component": "Hero"
+                },
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                },
+                {
+                  "key": "WhyChooseUsSection",
+                  "component": "WhyChooseUs"
+                },
+                {
+                  "key": "TestimonialsSection",
+                  "component": "Testimonials"
+                },
+                {
+                  "key": "GallerySection",
+                  "component": "Gallery"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                },
+                {
+                  "key": "ContactSection",
+                  "component": "Contact"
+                }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "eyebrow": "BRIGHTEN YOUR HOME",
+              "title_start": "Premium",
+              "title_highlight": "Painting Service",
+              "title_end": "for Home & Business.",
+              "description": "Our dedicated team of skilled painters is committed to delivering exceptional results with attention to detail.",
+              "button_text": "Learn More",
+              "button_href": "#services",
+              "image": "/img/hero-painter.webp",
+              "image_alt": "Paintora professional interior painter transforming a sunlit living room",
+              "stat_value": "800+",
+              "stat_label": "Happy Customers Worldwide",
+              "avatars": [
+                "/img/client-1.webp",
+                "/img/client-2.webp",
+                "/img/client-3.webp"
+              ]
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "COMPLETE PAINTING SOLUTIONS",
+              "title": "High-Quality",
+              "title_highlight": "Painting Materials",
+              "title_end": "for Every Space",
+              "description": "Explore a wide range of premium paints, primers, and finishes designed for durable, beautiful, and long-lasting results.",
+              "button_text": "EXPLORE PRODUCTS",
+              "button_href": "#services",
+              "image_main": "/img/ab1.webp",
+              "image_main_alt": "Freshly painted modern room accent wall",
+              "image_inset": "/img/ab2.webp",
+              "image_inset_alt": "Vibrant house paint cans, brushes, and colour swatches"
+            },
+            "services": {
+              "id": "services",
+              "eyebrow": "OUR SERVICES",
+              "title": "The Services that",
+              "title_highlight": "We Provide",
+              "subtitle": "We offer a complete range of painting and wall finishing solutions to enhance the beauty, comfort, and value of your home or business space.",
+              "image": "/img/services.webp",
+              "image_alt": "Stylishly painted navy living room with modern sofa and lighting",
+              "items": [
+                {
+                  "number": "01",
+                  "title": "Wall Paintings",
+                  "description": "Smooth, even coats using zero-VOC emulsion paints and laser-assisted surface prep for crisp, long-lasting walls."
+                },
+                {
+                  "number": "02",
+                  "title": "Room Wallpaper",
+                  "description": "Precision wallpaper hanging and seam-free installation in vinyl, linen, and textured designer finishes."
+                },
+                {
+                  "number": "03",
+                  "title": "Ceiling Wallpaper",
+                  "description": "Architectural ceiling finishes, matte whites, and accent ceiling coverings applied without drips or roller marks."
+                },
+                {
+                  "number": "04",
+                  "title": "Exterior Weatherproofing",
+                  "description": "UV-resistant elastomeric exterior coatings engineered to shield facades against monsoon dampness and fading."
+                },
+                {
+                  "number": "05",
+                  "title": "Texture & Stencil Art",
+                  "description": "Bespoke lime-wash, metallic, concrete, and geometric feature walls crafted by trained decorative specialists."
+                },
+                {
+                  "number": "06",
+                  "title": "Wood & Metal Polishing",
+                  "description": "PU, melamine, and anti-rust enamel coatings for doors, wardrobes, railings, and architectural trims."
+                }
+              ]
+            },
+            "why": {
+              "id": "why",
+              "eyebrow": "WHY CHOOSE US",
+              "title": "Transforming Spaces With Expert",
+              "title_highlight": "Painting Service",
+              "description": "Our experienced painters deliver precision, premium low-VOC materials, and hassle-free painting solutions for homes, offices, and commercial spaces. From thorough surface preparation, crack filling, and waterproof priming to smooth multi-coat finishes and protective floor masking, we ensure every corner looks spotless. Backed by colour experts, transparent timelines, and dedicated post-work cleanup, we transform your interiors and exteriors with lasting durability and craft.",
+              "image_main": "/img/w2.webp",
+              "image_main_alt": "Paintora certified painting team preparing an interior wall",
+              "image_inset": "/img/w1.webp",
+              "image_inset_alt": "Finished modern painted living room",
+              "stats": [
+                {
+                  "icon": "roller",
+                  "value": "500+",
+                  "label": "Projects Completed"
+                },
+                {
+                  "icon": "team",
+                  "value": "45+",
+                  "label": "Skilled Painters"
+                }
+              ]
+            },
+            "testimonials": {
+              "id": "testimonials",
+              "eyebrow": "CLIENTS TESTIMONIAL",
+              "title": "What Our",
+              "title_highlight": "Clients",
+              "title_end": "Say",
+              "subtitle": "Hear from our happy clients who trusted us for their painting needs and loved the results.",
+              "image": "/img/testimonial-main.webp",
+              "image_alt": "Freshly finished modern residence painted by Paintora",
+              "autoplay_ms": 3500,
+              "prev_aria": "Previous testimonial",
+              "next_aria": "Next testimonial",
+              "dot_aria": "View testimonial",
+              "items": [
+                {
+                  "name": "Priya Sharma",
+                  "role": "Homeowner",
+                  "avatar": "/img/client-2.webp",
+                  "rating": 5,
+                  "quote": "Excellent painting service! The team was professional, on time, and the finish is simply outstanding. Our home looks fresh, bright, and completely transformed."
+                },
+                {
+                  "name": "Rahul Mehta",
+                  "role": "Apartment Owner",
+                  "avatar": "/img/client-1.webp",
+                  "rating": 5,
+                  "quote": "From colour consultation to final cleanup, the Paintora crew was punctual, tidy, and remarkably detail-oriented."
+                },
+                {
+                  "name": "Amit Verma",
+                  "role": "Studio Founder",
+                  "avatar": "/img/client-3.webp",
+                  "rating": 5,
+                  "quote": "They finished our 3,000 sq ft office makeover ahead of schedule with zero paint smell and razor-sharp edges."
+                }
+              ]
+            },
+            "gallery": {
+              "id": "gallery",
+              "eyebrow": "OUR GALLERY",
+              "title": "Explore Our",
+              "title_highlight": "Painting Projects",
+              "subtitle": "A glimpse of our recent painting work for homes, offices, and commercial spaces.",
+              "load_more": "Load More",
+              "open_aria": "Open",
+              "close_aria": "Close popup",
+              "prev_aria": "Previous image",
+              "next_aria": "Next image",
+              "items": [
+                {
+                  "image": "/img/g1.webp",
+                  "alt": "Custom colour palette selection and paint tins",
+                  "label": "Colour Consultation"
+                },
+                {
+                  "image": "/img/g2.webp",
+                  "alt": "Vibrant accent wall finish in living room",
+                  "label": "Living Room Accent"
+                },
+                {
+                  "image": "/img/g3.webp",
+                  "alt": "Precision exterior wall painting",
+                  "label": "Exterior Painting"
+                },
+                {
+                  "image": "/img/g4.webp",
+                  "alt": "Minimalist textured white wall",
+                  "label": "Textured Wall Finish"
+                },
+                {
+                  "image": "/img/g5.webp",
+                  "alt": "Contemporary geometric bedroom wall",
+                  "label": "Bedroom Finish"
+                },
+                {
+                  "image": "/img/g6.webp",
+                  "alt": "Geometric feature wall and ceiling design",
+                  "label": "Geometric Feature"
+                },
+                {
+                  "image": "/img/g7.webp",
+                  "alt": "Living room repainting with paint tins",
+                  "label": "Living Room Makeover"
+                },
+                {
+                  "image": "/img/g8.webp",
+                  "alt": "Modern wall panel and ceiling finish",
+                  "label": "Architectural Trim"
+                }
+              ]
+            },
+            "cta_banner": {
+              "image": "/img/ph.webp",
+              "image_alt": "Paint cans and colour swatches",
+              "text": "Need Painting Services? Call Us Today",
+              "phone": "+100000000000",
+              "phone_href": "tel:+100000000000"
+            },
+            "contact": {
+              "id": "contact",
+              "eyebrow": "CONTACT WITH US",
+              "title": "HAVE",
+              "title_underline": "QUESTIONS?",
+              "title_highlight": "GET IN TOUCH FOR EXPERT ADVICE HERE!",
+              "map_embed": "https://maps.google.com/maps?q=123+Education+Lane,+New+York,+NY+10001&z=15&output=embed",
+              "map_title": "123 Education Lane, New York, NY 10001",
+              "map_open_label": "Open in Maps",
+              "map_open_href": "https://www.google.com/maps/search/?api=1&query=123+Education+Lane+New+York+NY+10001",
+              "form_title": "Send Us a Message",
+              "name_label": "NAME",
+              "name_placeholder": "Enter Your Name",
+              "email_label": "EMAIL",
+              "email_placeholder": "Enter Your Email Address",
+              "phone_label": "PHONE",
+              "phone_placeholder": "Enter Your Phone Number",
+              "date_placeholder": "Preferred Date *",
+              "service_placeholder": "Service Required *",
+              "service_options": [
+                "Interior Wall Painting",
+                "Exterior Weatherproofing",
+                "Room & Ceiling Wallpaper",
+                "Texture & Stencil Design",
+                "Wood & Metal Polishing"
+              ],
+              "message_label": "DETAILS MESSAGE",
+              "message_placeholder": "Type Here...",
+              "submit_button": "SUBMIT NOW",
+              "error_required": "Please complete all fields before submitting.",
+              "success_title": "Quote Request Received",
+              "success_message": "Thank you for contacting Paintora. Our painting specialist will reach out to schedule your site visit.",
+              "reset_button": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  }
+}
